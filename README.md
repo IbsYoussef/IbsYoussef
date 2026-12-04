@@ -1,12 +1,11 @@
 <div align="center">
 
-## Ibraheem Youssef | Software Engineer | Backend Engineer @ Muzz | Distributed Systems | Infrastructure Engineering | End-to-End Systems
+## Ibraheem Youssef | Backend Engineer & Full-Stack Engineer | Distributed Systems | Infrastructure Engineering | End-to-End Systems
 
 </div>
 
 ### 👨‍💻 About Me
 - 🌐 **End-to-end systems that scale** — backend systems and infrastructure to responsive user-facing frontends
-- ⚙️ Currently working as a **Go backend Engineer @ Muzz**
 - 🤝 **Problem solver. Team collaborator. Clear communicator. Project leadership.** — I believe the strongest engineering comes from people building together, not just code shipped alone
 - 🌱 Open to open source contributions and project collaborations, especially around Go, distributed systems, and infrastructure, though always happy to explore new tech stacks too
 - 🎮 When I'm not coding: anime and volleyball 🏐
@@ -53,10 +52,15 @@ Interactive Student Dashboard UI that displays real time data with a minimalist 
 
 ---
 
-### 📚 Currently Learning
-- ⚙️ **Deepening Go** — Focused on concurrency, goroutines, and idiomatic backend design
-- 🔁 **CI/CD & Terraform** — Exploring automated pipelines and infrastructure as code
-- ☁️ **Kubernetes & AWS** — Planning to pursue certifications alongside hands-on orchestration and cloud infrastructure work
+### 💪 Strengthening
+- ⚙️ **Go:** Concurrency, goroutines, and idiomatic backend design
+- ☁️ **Cloud infrastructure:** Kubernetes, Terraform, and CI/CD at a deeper level, working toward AWS and Kubernetes certifications
+
+---
+
+### 🔭 Future Interests
+- 🤖 **AI integrations:** Building AI features into backend systems and products
+- 🔄 **Automation:** Workflows and tooling that remove manual steps from engineering and business processes
 
 ---
 
