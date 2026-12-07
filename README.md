@@ -1,6 +1,6 @@
 <div align="center">
 
-## Ibraheem Youssef | Backend Engineer & Full-Stack Engineer | Distributed Systems | Infrastructure Engineering | End-to-End Systems
+## Ibraheem Youssef | Backend & Full-Stack Engineer | Distributed Systems | Infrastructure Engineering | End-to-End Systems
 
 </div>
 
